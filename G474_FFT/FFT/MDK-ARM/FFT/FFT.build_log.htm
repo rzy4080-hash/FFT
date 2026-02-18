@@ -1,0 +1,153 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: ran ziyun, ranziyun, LIC=TA39H-W0QC7-NTP3G-VIDTZ-CQL6N-T90A4
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.36.0.0
+Toolchain Path:  D:\STM32keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.36.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      CMSIS_AGDI.dll V1.33.0.0
+Dialog DLL:      TCM.DLL V1.53.0.0
+ 
+<h2>Project:</h2>
+C:\Users\28220\Desktop\MCU,LEARN\G474\G474_FFT\FFT\MDK-ARM\FFT.uvprojx
+Project File Date:  01/28/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\STM32keil5\ARM\ARMCC\Bin'
+Build target 'FFT'
+compiling SupportFunctions.c...
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(509): error:  #101: "ARM_MATH_SUCCESS" has already been declared in the current scope
+      ARM_MATH_SUCCESS        =  0,        /**< No error */
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(510): error:  #101: "ARM_MATH_ARGUMENT_ERROR" has already been declared in the current scope
+      ARM_MATH_ARGUMENT_ERROR = -1,        /**< One or more arguments are incorrect */
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(511): error:  #101: "ARM_MATH_LENGTH_ERROR" has already been declared in the current scope
+      ARM_MATH_LENGTH_ERROR   = -2,        /**< Length of data buffer is incorrect */
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(512): error:  #101: "ARM_MATH_SIZE_MISMATCH" has already been declared in the current scope
+      ARM_MATH_SIZE_MISMATCH  = -3,        /**< Size of matrices is not compatible with the operation */
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(513): error:  #101: "ARM_MATH_NANINF" has already been declared in the current scope
+      ARM_MATH_NANINF         = -4,        /**< Not-a-number (NaN) or infinity is generated */
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(514): error:  #101: "ARM_MATH_SINGULAR" has already been declared in the current scope
+      ARM_MATH_SINGULAR       = -5,        /**< Input matrix is singular and cannot be inverted */
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(515): error:  #101: "ARM_MATH_TEST_FAILURE" has already been declared in the current scope
+      ARM_MATH_TEST_FAILURE   = -6         /**< Test Failed */
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(516): error:  #256: invalid redeclaration of type name "arm_status"  (declared at line 585 of "D:\STM32keil5\ARM\CMSIS\5.8.0\CMSIS\DSP\Include\arm_math_types.h")
+    } arm_status;
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(903): error:  #247: function "read_q15x2"  has already been defined
+  __STATIC_FORCEINLINE q31_t read_q15x2 (
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(922): error:  #247: function "read_q15x2_ia"  has already been defined
+  __STATIC_FORCEINLINE q31_t read_q15x2_ia (
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(942): error:  #247: function "read_q15x2_da"  has already been defined
+  __STATIC_FORCEINLINE q31_t read_q15x2_da (
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(963): error:  #247: function "write_q15x2_ia"  has already been defined
+  __STATIC_FORCEINLINE void write_q15x2_ia (
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(984): error:  #247: function "write_q15x2"  has already been defined
+  __STATIC_FORCEINLINE void write_q15x2 (
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1004): error:  #247: function "read_q7x4_ia"  has already been defined
+  __STATIC_FORCEINLINE q31_t read_q7x4_ia (
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1026): error:  #247: function "read_q7x4_da"  has already been defined
+  __STATIC_FORCEINLINE q31_t read_q7x4_da (
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1046): error:  #247: function "write_q7x4_ia"  has already been defined
+  __STATIC_FORCEINLINE void write_q7x4_ia (
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1157): error:  #247: function "clip_q63_to_q31"  has already been defined
+    __STATIC_FORCEINLINE q31_t clip_q63_to_q31(
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1167): error:  #247: function "clip_q63_to_q15"  has already been defined
+    __STATIC_FORCEINLINE q15_t clip_q63_to_q15(
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1177): error:  #247: function "clip_q31_to_q7"  has already been defined
+    __STATIC_FORCEINLINE q7_t clip_q31_to_q7(
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1187): error:  #247: function "clip_q31_to_q15"  has already been defined
+    __STATIC_FORCEINLINE q15_t clip_q31_to_q15(
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1197): error:  #247: function "mult32x64"  has already been defined
+    __STATIC_FORCEINLINE q63_t mult32x64(
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1208): error:  #247: function "arm_recip_q31"  has already been defined
+    __STATIC_FORCEINLINE uint32_t arm_recip_q31(
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1259): error:  #247: function "arm_recip_q15"  has already been defined
+    __STATIC_FORCEINLINE uint32_t arm_recip_q15(
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1331): error:  #247: function "arm_norm_64_to_32u"  has already been defined
+  __STATIC_INLINE  void arm_norm_64_to_32u(uint64_t in, int32_t * normalized, int32_t *norm)
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(1383): error:  #247: function "arm_div_q63_to_q31"  has already been defined
+  __STATIC_INLINE q31_t arm_div_q63_to_q31(q63_t num, q31_t den)
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(2255): error:  #101: "ARM_SORT_BITONIC" has already been declared in the current scope
+      ARM_SORT_BITONIC   = 0,
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(2257): error:  #101: "ARM_SORT_BUBBLE" has already been declared in the current scope
+      ARM_SORT_BUBBLE    = 1,
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(2259): error:  #101: "ARM_SORT_HEAP" has already been declared in the current scope
+      ARM_SORT_HEAP      = 2,
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(2261): error:  #101: "ARM_SORT_INSERTION" has already been declared in the current scope
+      ARM_SORT_INSERTION = 3,
+../Middlewares/ST/ARM/DSP/Inc/arm_math.h(2263): error:  #101: "ARM_SORT_QUICK" has already been declared in the current scope
+      ARM_SORT_QUICK     = 4,
+D:/STM32keil5/ARM/CMSIS/5.8.0/CMSIS/DSP/Source/SupportFunctions/SupportFunctions.c: 0 warnings, 30 errors
+"FFT\FFT.axf" - 30 Error(s), 0 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.8.0.pack
+                ARM.CMSIS.5.8.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: DSP Variant: Source Version: 1.9.0-dev
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32G4xx_DFP.2.2.0.pack
+                Keil.STM32G4xx_DFP.2.2.0
+                STMicroelectronics STM32G4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_FFT
+  D:/STM32keil5/ARM/CMSIS/5.8.0/CMSIS/DSP/Include
+  D:/STM32keil5/ARM/CMSIS/5.8.0/CMSIS/DSP/PrivateInclude
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:DSP:Source:1.9.0-dev
+      Source file:   CMSIS/DSP/Source/SupportFunctions/SupportFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/DistanceFunctions/DistanceFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/StatisticsFunctions/StatisticsFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/FastMathFunctions/FastMathFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/BayesFunctions/BayesFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/SVMFunctions/SVMFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/BayesFunctions/BayesFunctions.c
+      Source file:   CMSIS/DSP/Source/CommonTables/CommonTables.c
+      Source file:   CMSIS/DSP/Source/ComplexMathFunctions/ComplexMathFunctions.c
+      Source file:   CMSIS/DSP/Source/QuaternionMathFunctions/QuaternionMathFunctions.c
+      Source file:   CMSIS/DSP/Source/BasicMathFunctions/BasicMathFunctions.c
+      Source file:   CMSIS/DSP/Source/ControllerFunctions/ControllerFunctions.c
+      Source file:   CMSIS/DSP/Source/FilteringFunctions/FilteringFunctions.c
+      Source file:   CMSIS/DSP/Source/MatrixFunctions/MatrixFunctions.c
+      Source file:   CMSIS/DSP/Source/DistanceFunctions/DistanceFunctions.c
+      Source file:   CMSIS/DSP/Source/StatisticsFunctions/StatisticsFunctions.c
+      Include file:  CMSIS/DSP/Include/arm_const_structs.h
+      Source file:   CMSIS/DSP/Source/SupportFunctions/SupportFunctions.c
+      Source file:   CMSIS/DSP/Source/FastMathFunctions/FastMathFunctions.c
+      Source file:   CMSIS/DSP/Source/SVMFunctions/SVMFunctions.c
+      Include file:  CMSIS/DSP/Include/arm_common_tables_f16.h
+      Source file:   CMSIS/DSP/Source/TransformFunctions/TransformFunctions.c
+      Include file:  CMSIS/DSP/Include/arm_math_f16.h
+      Include file:  CMSIS/DSP/Include/arm_math.h
+      Include file:  CMSIS/DSP/Include/arm_common_tables.h
+      Include file:  CMSIS/DSP/Include/arm_const_structs_f16.h
+      Source file:   CMSIS/DSP/Source/MatrixFunctions/MatrixFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/BasicMathFunctions/BasicMathFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/InterpolationFunctions/InterpolationFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/FilteringFunctions/FilteringFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/CommonTables/CommonTablesF16.c
+      Source file:   CMSIS/DSP/Source/TransformFunctions/TransformFunctionsF16.c
+      Source file:   CMSIS/DSP/Source/InterpolationFunctions/InterpolationFunctions.c
+      Source file:   CMSIS/DSP/Source/ComplexMathFunctions/ComplexMathFunctionsF16.c
+Target not created.
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

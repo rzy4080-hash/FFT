@@ -1,0 +1,17 @@
+fft\supportfunctions.o: D:/STM32keil5/ARM/CMSIS/5.8.0/CMSIS/DSP/Source/SupportFunctions/SupportFunctions.c
+fft\supportfunctions.o: D:/STM32keil5/ARM/CMSIS/5.8.0/CMSIS/DSP/Source/SupportFunctions/arm_barycenter_f32.c
+fft\supportfunctions.o: D:\STM32keil5\ARM\CMSIS\5.8.0\CMSIS\DSP\Include\dsp/support_functions.h
+fft\supportfunctions.o: D:\STM32keil5\ARM\CMSIS\5.8.0\CMSIS\DSP\Include\arm_math_types.h
+fft\supportfunctions.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+fft\supportfunctions.o: D:\STM32keil5\ARM\ARMCC\Bin\..\include\stdint.h
+fft\supportfunctions.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+fft\supportfunctions.o: D:\STM32keil5\ARM\ARMCC\Bin\..\include\string.h
+fft\supportfunctions.o: D:\STM32keil5\ARM\ARMCC\Bin\..\include\math.h
+fft\supportfunctions.o: D:\STM32keil5\ARM\ARMCC\Bin\..\include\float.h
+fft\supportfunctions.o: D:\STM32keil5\ARM\ARMCC\Bin\..\include\limits.h
+fft\supportfunctions.o: D:\STM32keil5\ARM\CMSIS\5.8.0\CMSIS\DSP\Include\arm_math_memory.h
+fft\supportfunctions.o: D:\STM32keil5\ARM\CMSIS\5.8.0\CMSIS\DSP\Include\dsp/none.h
+fft\supportfunctions.o: D:\STM32keil5\ARM\CMSIS\5.8.0\CMSIS\DSP\Include\dsp/utils.h
+fft\supportfunctions.o: D:/STM32keil5/ARM/CMSIS/5.8.0/CMSIS/DSP/Source/SupportFunctions/arm_bitonic_sort_f32.c
+fft\supportfunctions.o: D:\STM32keil5\ARM\CMSIS\5.8.0\CMSIS\DSP\PrivateInclude\arm_sorting.h
+fft\supportfunctions.o: ../Middlewares/ST/ARM/DSP/Inc/arm_math.h
